@@ -1,0 +1,10 @@
+*.sqlite3
+*.db
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+*.log
+local_settings.py
+.idea
